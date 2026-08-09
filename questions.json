@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is the common name for a mechanism that converts rotary motion into linear motion using a threaded shaft?",
+      "gold_answer": "Lead screw or ball screw",
+      "keywords": ["lead screw", "ball screw", "screw"]
+    },
+    {
+      "id": "q2",
+      "question": "Which material property indicates a material's ability to absorb energy and deform plastically before fracturing?",
+      "gold_answer": "Toughness",
+      "keywords": ["toughness", "tough"]
+    },
+    {
+      "id": "q3",
+      "question": "In a four-stroke internal combustion engine, what is the stroke that follows the compression stroke?",
+      "gold_answer": "Power stroke or Expansion stroke",
+      "keywords": ["power", "expansion", "combustion"]
+    },
+    {
+      "id": "q4",
+      "question": "What term describes the tendency of a material to deform continuously under a constant load at elevated temperatures?",
+      "gold_answer": "Creep",
+      "keywords": ["creep"]
+    },
+    {
+      "id": "q5",
+      "question": "What is the primary function of a differential in a vehicle?",
+      "gold_answer": "To allow the drive wheels to rotate at different speeds while cornering.",
+      "keywords": ["different speeds", "cornering", "turning", "slip"]
+    },
+    {
+      "id": "q6",
+      "question": "Which dimensionless number is used to predict whether a fluid flow will be laminar or turbulent?",
+      "gold_answer": "Reynolds number",
+      "keywords": ["reynolds"]
+    },
+    {
+      "id": "q7",
+      "question": "What type of gear is used to connect non-parallel, non-intersecting shafts?",
+      "gold_answer": "Worm gear or Crossed helical gear",
+      "keywords": ["worm", "crossed helical"]
+    },
+    {
+      "id": "q8",
+      "question": "In thermodynamics, what is an isochoric process?",
+      "gold_answer": "A process that occurs at constant volume.",
+      "keywords": ["constant volume", "volume remains constant"]
+    },
+    {
+      "id": "q9",
+      "question": "What is the mechanical advantage of a simple pulley system with 4 ropes supporting the movable block?",
+      "gold_answer": "4",
+      "keywords": ["four", "4"]
+    },
+    {
+      "id": "q10",
+      "question": "What failure theory is often most appropriate for predicting the yielding of ductile materials?",
+      "gold_answer": "Von Mises yield criterion (Maximum Distortion Energy Theory)",
+      "keywords": ["von mises", "distortion energy"]
+    }
+  ]
+}
